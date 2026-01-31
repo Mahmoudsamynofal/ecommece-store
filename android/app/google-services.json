@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066076125057",
+    "project_id": "e-comercapp",
+    "storage_bucket": "e-comercapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066076125057:android:5bedfd81d50cf62919da80",
+        "android_client_info": {
+          "package_name": "com.example.electronic_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvV7CT56fdcl_B2HclARX_Kv6hAQK0jUo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
